@@ -1,0 +1,9 @@
+[
+null,
+{"id":1,"expanded":true,"name":"MAP001","order":1,"parentId":0,"scrollX":982.8,"scrollY":527.4},
+{"id":2,"expanded":false,"name":"MAP002","order":2,"parentId":1,"scrollX":973.1999999999999,"scrollY":527.4},
+{"id":3,"expanded":true,"name":"good ending map","order":3,"parentId":0,"scrollX":982.8,"scrollY":527.4},
+{"id":4,"expanded":true,"name":"normal ending map","order":4,"parentId":0,"scrollX":832,"scrollY":640},
+{"id":5,"expanded":true,"name":"bad ending map","order":5,"parentId":0,"scrollX":832,"scrollY":640},
+{"id":6,"expanded":false,"name":"Pre-title map","order":6,"parentId":0,"scrollX":982.8,"scrollY":527.4}
+]
